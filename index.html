@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Шесть шагов полевого визита</title>
+
+<style>
+:root{
+  --bg1:#f5f7fb;
+  --bg2:#e9eef8;
+  --text:#162033;
+  --muted:#6b768c;
+  --accent:#2f6df6;
+  --accent2:#6d5efc;
+  --line:rgba(0,0,0,.08);
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Inter, Arial;
+  background:
+    radial-gradient(circle at top left, rgba(109,94,252,.18), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(59,130,246,.15), transparent 30%),
+    linear-gradient(180deg,var(--bg1),var(--bg2));
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding:20px;
+}
+
+/* КАРТОЧКА */
+.phone{
+  width:420px;
+  max-width:100%;
+  aspect-ratio:9/16;
+  background:rgba(255,255,255,.9);
+  border-radius:30px;
+  padding:18px 18px 30px;
+  box-shadow:0 25px 70px rgba(0,0,0,.15);
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+/* ЛОГО */
+.logo-wrap{
+  display:flex;
+  justify-content:center;
+  padding-top:4px;
+}
+
+.logo{
+  width:130px;
+  max-width:60%;
+  height:auto;
+}
+
+/* HERO */
+.hero{
+  background:rgba(255,255,255,.75);
+  backdrop-filter:blur(12px);
+  border-radius:24px;
+  padding:18px;
+  border:1px solid var(--line);
+}
+
+.badge{
+  font-size:12px;
+  color:var(--accent2);
+  margin-bottom:10px;
+  font-weight:600;
+}
+
+h1{
+  margin:0;
+  font-size:28px;
+  line-height:1.1;
+}
+
+.line{
+  width:80px;
+  height:4px;
+  background:linear-gradient(90deg,var(--accent2),var(--accent));
+  border-radius:999px;
+  margin:10px 0;
+}
+
+.hero p{
+  color:var(--muted);
+  font-size:14px;
+  margin:0;
+}
+
+/* КАРТОЧКИ */
+.card{
+  background:rgba(255,255,255,.7);
+  border-radius:20px;
+  padding:14px;
+  border:1px solid var(--line);
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+}
+
+.step{
+  background:white;
+  border-radius:16px;
+  padding:10px;
+  text-align:center;
+  font-size:12px;
+}
+
+.step strong{
+  display:block;
+  color:var(--accent);
+  font-size:16px;
+}
+
+/* КНОПКИ */
+.actions{
+  margin-top:10px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.btn{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px;
+  border-radius:20px;
+  text-decoration:none;
+  font-weight:700;
+  transition:.2s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+}
+
+.primary{
+  background:linear-gradient(135deg,var(--accent2),var(--accent));
+  color:white;
+}
+
+.secondary{
+  background:white;
+  border:1px solid var(--line);
+  color:var(--text);
+}
+
+.sub{
+  font-size:12px;
+  opacity:.8;
+}
+
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:var(--muted);
+  margin-top:6px;
+}
+
+/* ГОД */
+.year{
+  margin-top:10px;
+  text-align:center;
+  font-size:12px;
+  color:var(--muted);
+  opacity:.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+  <!-- ЛОГО -->
+  <div class="logo-wrap">
+    <img src="logo.png" alt="Радуга Боттлерс" class="logo">
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="badge">Стартовый курс • практика в полях</div>
+    <h1>Шесть шагов<br>полевого визита</h1>
+    <div class="line"></div>
+    <p>
+      Базовый тренинг для торговых представителей компании «Радуга».
+      Понятная логика работы в точке: от подготовки к визиту до фиксации результата.
+    </p>
+  </div>
+
+  <!-- ОПИСАНИЕ -->
+  <div class="card">
+    <strong>Что внутри</strong>
+    <p style="margin:6px 0 0; font-size:13px; color:var(--muted);">
+      Пошаговая система полевого визита, работа с точкой,
+      формирование предложения и закрепление результата.
+    </p>
+  </div>
+
+  <!-- ШАГИ -->
+  <div class="steps">
+    <div class="step"><strong>01</strong>Регистрация</div>
+    <div class="step"><strong>02</strong>Тренинг</div>
+    <div class="step"><strong>03</strong>Тест</div>
+  </div>
+
+  <!-- КНОПКИ -->
+  <div class="actions">
+
+    <a href="https://forms.gle/vuAwFie4QUVeYWH7A" class="btn primary">
+      <div>
+        Зарегистрироваться<br>
+        <span class="sub">получить доступ</span>
+      </div>
+      →
+    </a>
+
+    <a href="https://forms.gle/viJibVot1iM2oi1aA" class="btn secondary">
+      <div>
+        Пройти тестирование<br>
+        <span class="sub">проверить знания</span>
+      </div>
+      →
+    </a>
+
+    <div class="footer">
+      Сначала регистрация → Посмотр тренинга → Затем тест
+    </div>
+
+    <div class="year">2026</div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
